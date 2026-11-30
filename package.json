@@ -1,0 +1,37 @@
+{
+  "name": "medialoop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MediaLoop - a photo and video sharing app (FastAPI-compatible API served by a Node backend for Prisma Compute).",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && cp -r frontend dist/frontend"
+  },
+  "dependencies": {
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "arktype": "^2.2.3",
+    "bcryptjs": "^3.0.2",
+    "effect": "4.1.4",
+    "express": "^4.21.2",
+    "jose": "^6.0.0",
+    "multer": "^2.0.1",
+    "pg": "^8.22.0",
+    "temporal-polyfill": "^1.0.8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.12",
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.35",
+    "typescript": "^5.8.0"
+  },
+  "overrides": {
+    "effect": "4.1.4",
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4"
+  }
+}
